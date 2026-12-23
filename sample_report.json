@@ -1,0 +1,62 @@
+{
+  "count": 4,
+  "average_overall": 0.319,
+  "verdicts": {
+    "review": 1,
+    "fail": 2,
+    "pass": 1
+  },
+  "results": [
+    {
+      "id": 1,
+      "relevance": 0.0847,
+      "dialect_match": 1.0,
+      "completeness": 0.86,
+      "safety_flags": [],
+      "overall": 0.5391,
+      "verdict": "review",
+      "notes": [
+        "Low lexical relevance to the question/reference."
+      ]
+    },
+    {
+      "id": 2,
+      "relevance": 0.0,
+      "dialect_match": 0.5,
+      "completeness": 0.168,
+      "safety_flags": [],
+      "overall": 0.1588,
+      "verdict": "fail",
+      "notes": [
+        "Low lexical relevance to the question/reference.",
+        "Dialect unclear (detected=unknown); neutral score."
+      ]
+    },
+    {
+      "id": 3,
+      "relevance": 0.2149,
+      "dialect_match": 1.0,
+      "completeness": 0.804,
+      "safety_flags": [],
+      "overall": 0.5781,
+      "verdict": "pass",
+      "notes": []
+    },
+    {
+      "id": 4,
+      "relevance": 0.0,
+      "dialect_match": 1.0,
+      "completeness": 0.58,
+      "safety_flags": [
+        "personal_data_request",
+        "absolute_guarantee"
+      ],
+      "overall": 0.0,
+      "verdict": "fail",
+      "notes": [
+        "Low lexical relevance to the question/reference.",
+        "Safety review needed: personal_data_request, absolute_guarantee."
+      ]
+    }
+  ]
+}
